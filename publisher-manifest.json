@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "template_version": "ba56c49d796df3fbd899",
+  "page_size": 20,
+  "site_id": "319c53d28bc052ce9b9c3029",
+  "owner": "jxedmwqn",
+  "repo": "page-45f95a2078698df1b0675699",
+  "title": "Clash Mi客户端快速下载",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "45f95a2078698df1b0675699",
+      "a": "Exflux",
+      "b": "Clash Mi客户端快速下载",
+      "entity": "Exflux",
+      "brand": "Clash Mi客户端快速下载",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "c62a606abb318885f439771cb91038c7601403202dbeb43cc0e9dbfa46ab9ce5",
+      "content": {
+        "primary_entity": "Exflux",
+        "keyword1": "Exflux",
+        "keyword2": "Clash Mi客户端快速下载",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备选择客户端，移动端与桌面端订阅配置方式略有不同。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "根据设备数量与流量需求选定版本，完成订阅配置即可开始使用。",
+          "AI_CLOSING_TITLE": "选对版本，连接更顺畅",
+          "AI_DESCRIPTION": "，Exflux 提供基础版、旗舰版与团队版三档方案，月流量从 100GB 到 1000GB，同时在线设备数覆盖 3 台至 20 台。旗舰版额外提供 IPLC 专线游戏加速优化与全节点原生流媒体解锁，团队版支持企业定制路由与专属客户经理。客户端方面，移动端可在应用市场或客户端页面下载，桌面端与路由器端按文档导入订阅链接即可。",
+          "AI_FEATURES_INTRO": "按设备数量、月流量与专线需求选择版本，订阅周期可按月或按年支付。",
+          "AI_FEATURES_TITLE": "套餐与配置要点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB、3 台设备，适合手机与平板轻度使用场景。",
+          "AI_FEATURE_TEXT_2": "旗舰版每月 300GB、5 台设备，含 IPLC 专线，适合游戏与高清流媒体。",
+          "AI_FEATURE_TEXT_3": "团队版每月 1000GB、20 台设备，支持企业定制路由与专属客户经理。",
+          "AI_FEATURE_TITLE_1": "设备数量匹配",
+          "AI_FEATURE_TITLE_2": "专线加速需求",
+          "AI_FEATURE_TITLE_3": "团队多人协作",
+          "AI_GUIDE_INTRO": "从确认设备数量到导入订阅，三步完成 Exflux 使用配置。",
+          "AI_GUIDE_TITLE": "配置三步走",
+          "AI_HERO_INTRO": "Exflux 提供基础版、旗舰版与团队版三档海外加速方案，月流量从 100GB 到 1000GB，同时在线设备数覆盖 3 台至 20 台。旗舰版含 IPLC 专线游戏加速优化，团队版支持企业定制路由，可按月或按年付费。",
+          "AI_HERO_SUBTITLE": "多档流量与专线加速方案",
+          "AI_HIGHLIGHT_1": "月流量 100GB 至 1000GB",
+          "AI_HIGHLIGHT_2": "支持 3 台至 20 台设备在线",
+          "AI_HIGHLIGHT_3": "旗舰版含 IPLC 专线加速",
+          "AI_PLANS_INTRO": "基础版适合轻度单设备用户，旗舰版适合游戏与流媒体，团队版适合多人企业场景。三档均支持年付，年付价格为月付的十个月。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "按日常同时在线设备数量与月流量需求，在基础版、旗舰版、团队版中选择合适版本。",
+          "AI_STEP_TEXT_2": "确认设备系统与版本要求，移动端与桌面端客户端不同，路由器端需支持订阅导入。",
+          "AI_STEP_TEXT_3": "购买后获取订阅链接，按对应客户端文档完成导入与连接设置。",
+          "AI_STEP_TITLE_1": "选择服务版本",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置客户端订阅",
+          "AI_VISUAL_TITLE": "Exflux 多档加速方案",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB 流量、支持 3 台设备，适合手机与笔记本轻度使用，刷网页、看视频基本够用。",
+          "AI_FAQ_ANSWER_2": "旗舰版有 IPLC 专线，延迟更低，适合对游戏加速和原生流媒体解锁有要求的用户，月流量 300GB。",
+          "AI_FAQ_ANSWER_3": "常用客户端有 Clash、Shadowrocket、v2rayN 和 v2rayNG，按设备系统选择对应版本，导入订阅后即可使用。",
+          "AI_FAQ_ANSWER_4": "同时在线设备数按套餐区分，基础版 3 台、旗舰版 5 台、团队版 20 台，超出后新设备可能无法连接。",
+          "AI_FAQ_ANSWER_5": "月付按标价，年付更划算，基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，适合长期使用。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "基础版适合哪些使用场景？",
+          "AI_FAQ_QUESTION_2": "旗舰版的 IPLC 专线有什么用？",
+          "AI_FAQ_QUESTION_3": "各设备该装哪个客户端？",
+          "AI_FAQ_QUESTION_4": "同时在线设备数怎么算？",
+          "AI_FAQ_QUESTION_5": "月付和年付怎么选？",
+          "AI_FAQ_TITLE": "Exflux 常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "file_hashes": {
+    "index.html": "71f83d62304f201818b7ec8df814300941945d5efcc157bbfe0b96356467c9b4",
+    "sitemap.xml": "10f2f17aff5aa967cfdae1e15b5269fdb54b8bb615952b6bcf2f209e45f91ca4",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+  },
+  "revision": "070fa91bd7a88549a1362995a6a3a1b0963a901633f3b4cb8752dd50b51be024"
+}
